@@ -8,3 +8,8 @@ const counterReducer = (state, action) => {
 };
 
 const store = createStore(counterReducer);
+
+const counterSubscriber = () => {
+  const latestState = store.getState();
+  console.log(latestState);
+};
