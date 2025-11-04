@@ -7,4 +7,4 @@ const counterReducer = (state, action) => {
   };
 };
 
-const store = createStore();
+const store = createStore(counterReducer);
